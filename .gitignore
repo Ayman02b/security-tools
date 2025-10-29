@@ -1,0 +1,18 @@
+# Résultats des scans
+nmap/scans/
+owasp-zap/reports/
+*.txt
+*.xml
+*.json
+*.html
+*.nmap
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers éditeur
+.vscode/
+.idea/
+*.swp
+*.swo
